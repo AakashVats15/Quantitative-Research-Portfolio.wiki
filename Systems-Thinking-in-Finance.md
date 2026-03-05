@@ -1,0 +1,11 @@
+# **Systems Thinking in Finance**
+
+Systems thinking is at the core of how I approach quantitative research. Financial markets are not isolated equations or standalone models — they are interconnected systems where signals propagate, feedback loops form, and small local changes can create large global effects. This is the same mental framework I developed in RF engineering, where understanding the entire signal chain is essential to predicting system behaviour.
+
+In finance, systems thinking means recognising that risk, pricing, volatility, and market behaviour are not independent components. They interact. They amplify. They distort each other under stress. A model is never just a model — it is part of a larger ecosystem of assumptions, data flows, and market dynamics. This perspective shapes the way I design, test, and validate quantitative frameworks.
+
+Systems thinking helps me break down complex financial problems into structured, testable components. Whether I’m building a pricing engine, analysing factor exposures, or modelling volatility, I approach the work the same way I approached RF systems: understand the architecture, identify the dependencies, and test each part before trusting the whole. This mindset is essential in market risk and model validation, where the goal is not just to build models but to understand how they behave under different conditions.
+
+It also drives my focus on reproducibility and modular design. A system is only as reliable as its weakest link, so I build frameworks that are transparent, easy to diagnose, and straightforward to extend. This ensures that when assumptions change — and they always do — the system can adapt without breaking. In finance, where regimes shift and distributions evolve, this adaptability is critical.
+
+Systems thinking is the bridge between engineering and quant work. It allows me to see financial models not as isolated tools but as components of a larger, dynamic system. That perspective is what I bring into quantitative research, market risk, and model validation.
