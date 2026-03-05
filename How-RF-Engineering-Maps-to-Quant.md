@@ -1,0 +1,11 @@
+# **How RF Engineering Maps to Quant**
+
+My background in RF engineering is the foundation of how I approach quantitative research today. At first glance, these fields look unrelated, but the underlying mindset, mathematical tools, and modelling discipline are remarkably aligned. RF taught me to think in terms of stochastic systems, noise, uncertainty, and model‑to‑reality alignment — the exact principles that drive quantitative finance.
+
+In RF, every system is a probabilistic system. Signals fluctuate, noise accumulates, and real‑world behaviour rarely matches the idealised model. You learn to build frameworks that are modular, testable, and reproducible. You learn to validate assumptions, analyse distributions, and understand how small parameter changes can create large behavioural shifts. These habits are identical to the expectations placed on quants working in market risk and model validation.
+
+Financial markets behave like noisy RF systems. Prices move as stochastic processes. Volatility clusters the way interference patterns do. Tail events matter just as much as out‑of‑band distortions. And just like in RF, models must be challenged, stress‑tested, and validated before they can be trusted. The discipline I developed in engineering — designing simulations, analysing uncertainty, and building automated measurement frameworks — translates directly into building and validating financial models.
+
+This is why the transition into quant feels natural. The mathematical intuition, the systems‑thinking approach, and the habit of grounding theory in empirical behaviour all carry over seamlessly. The projects in this portfolio are the practical expression of that translation: pricing engines, volatility models, factor risk frameworks, forecasting pipelines, and stochastic simulations built with the same engineering rigour I applied in RF.
+
+RF engineering didn’t just prepare me for quant — it shaped the way I think about modelling, uncertainty, and risk. That mindset is what I bring into quantitative research, market risk, and model validation.
