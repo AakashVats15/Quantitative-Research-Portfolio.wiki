@@ -11,3 +11,9 @@ This is the mindset I bring into quant work: a systems‑level way of thinking t
 The projects in this portfolio reflect that approach. They aren’t just implementations — they’re exercises in model behaviour, diagnostics, and validation. From volatility modelling to PCA factor risk to stochastic simulations, each project is built with the same engineering discipline: clarity, reproducibility, and a deep respect for uncertainty.
 
 This is what defines my quant mindset. It’s not a shift away from engineering — it’s the natural extension of it into a domain where the same principles apply, just with different tools and different data.
+
+## Sub‑sections
+- [How RF Engineering Maps to Quant](How-RF-Engineering-Maps-to-Quant)
+- [Systems Thinking in Finance](Systems-Thinking-in-Finance)
+- [Model Validation Mindset](Model-Validation-Mindset)
+- [Risk Modelling Philosophy](Risk-Modelling-Philosophy)
