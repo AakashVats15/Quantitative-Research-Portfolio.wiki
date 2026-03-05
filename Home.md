@@ -1,0 +1,11 @@
+# Welcome to My Quantitative Research Portfolio
+
+I’m Aakash, and my path into quantitative research comes from a background that might look unconventional at first glance: RF engineering. But the deeper I went into modelling noisy systems, automating measurement frameworks, and validating real‑world behaviour against theoretical expectations, the more obvious the connection became. RF taught me to think in terms of stochastic processes, uncertainty, signal behaviour, and model‑to‑reality alignment — the same foundations that drive quantitative finance.
+
+In RF, nothing behaves perfectly. Systems drift, noise compounds, assumptions break, and models must be stress‑tested before they can be trusted. That environment shaped the way I approach quantitative problems today. I learned to design modular frameworks, analyse distributions, challenge assumptions, and build simulations that reflect real‑world behaviour rather than idealised theory. Those habits translate directly into market risk modelling, model validation, and quantitative research.
+
+This portfolio is the practical expression of that transition. It brings together projects in pricing, volatility modelling, factor risk, forecasting, and systematic strategy analysis — each one built with the same engineering discipline I applied in RF automation. The goal is simple: demonstrate that I can design, test, and validate financial models with the same rigour expected in professional quant roles.
+
+If you’re exploring this Wiki, you’ll find a consistent theme: a systems‑thinking approach applied to financial modelling. Whether it’s building a pricing engine, analysing fat‑tailed distributions, constructing a PCA factor model, or validating ARIMA forecasts, the underlying mindset is the same — structure the problem, model the uncertainty, test the assumptions, and make the results reproducible.
+
+This is the foundation I bring into quantitative research, market risk, and model validation. And this Wiki is where that journey becomes visible.
